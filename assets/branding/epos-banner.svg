@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<rect width="1200" height="340" rx="22" fill="#0D1117"/>
+<g transform="translate(74 70) scale(2.5)" fill="none" stroke="#438BE5" stroke-width="2.5" stroke-linejoin="round"><path d="M35 0 L70 20 L70 60 L35 80 L0 60 L0 20 Z"/><path d="M0 20 L35 40 L70 20 M35 40 V80 M17 10 L52 30 V70 M52 10 L17 30 V70"/><circle cx="35" cy="40" r="5" fill="#438BE5"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="305" y="165" font-size="105" font-weight="700" letter-spacing="14" fill="#F0F6FC">EPOS</text><text x="310" y="212" font-size="25" letter-spacing="1" fill="#F0F6FC">ENTERPRISE PLATFORM OPERATIONS SYSTEM</text><text x="310" y="254" font-size="25" fill="#438BE5">Discover. Automate. Protect. Optimize.</text></g></svg>
