@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/branding/epos-banner.svg"
+       alt="EPOS - Enterprise Platform Operations System"
+       width="100%">
+</p>
 # EPOS — Enterprise Platform Operations System
 
 > Discover. Automate. Protect. Optimize.
