@@ -3,6 +3,7 @@
        alt="EPOS - Enterprise Platform Operations System"
        width="100%">
 </p>
+
 # EPOS — Enterprise Platform Operations System
 
 > Discover. Automate. Protect. Optimize.
@@ -37,6 +38,14 @@ The proposed foundation uses Kubernetes-hosted Semaphore, Ansible, PostgreSQL an
 - Evidence-driven changes and independent post-change validation.
 - Modular adapters and incremental delivery.
 - No automatic reboot without an explicitly approved reboot workflow.
+
+## Evolutionary engineering
+
+EPOS preserves its operational COREs while recurring learning tracks deepen Linux, automation, IaC, Kubernetes, reliability and security. Technology choices are workload-driven and distribution-agnostic.
+
+The Kubernetes platform must be independently bootstrappable, maintainable and recoverable without EPOS. Managed systems must continue operating when EPOS is unavailable.
+
+See the [evolutionary roadmap](docs/roadmap.md), [technology radar](docs/technology-radar.md), [independent Kubernetes lifecycle plan](docs/kubernetes-platform.md), [architecture](docs/architecture.md) and [ADRs](docs/adr/README.md).
 
 ## CORE roadmap
 
